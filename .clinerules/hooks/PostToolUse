@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+payload="$(cat)"
+bun run .clinerules/hooks/sdd-iterate.ts <<EOF
+$payload
+EOF
