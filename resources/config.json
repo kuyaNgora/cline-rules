@@ -1,0 +1,35 @@
+{
+  "version": "4.1",
+  "name": "SDD Universal Resources",
+  "description": "Reference materials for Spec-Driven Development",
+  "directories": {
+    "skills": "Domain knowledge patterns for different phases",
+    "hooks": "Iteration patterns for systematic refinement",
+    "templates": "Default templates for spec documents",
+    "references": "Patterns, checklists, and best practices",
+    "assets": "Visual templates and diagrams"
+  },
+  "skills": {
+    "sdd-research": "Codebase exploration and pattern investigation",
+    "sdd-planning": "Architecture design and task breakdown",
+    "sdd-implementation": "Code generation and execution",
+    "sdd-audit": "Spec-driven code review and validation",
+    "sdd-evolve": "Living documentation updates"
+  },
+  "hooks": {
+    "test-iteration": "Run tests until passing",
+    "ui-refinement": "Iterate on UI until matches design",
+    "linter-fix": "Fix linter errors until clean"
+  },
+  "templates": {
+    "brief": "Quick 30-minute feature planning",
+    "research": "Pattern investigation findings",
+    "spec": "Detailed requirements with user stories",
+    "plan": "Technical architecture and design",
+    "tasks": "Actionable implementation tasks",
+    "todo-list": "Execution tracking checklist"
+  },
+  "assets": {
+    "diagrams": "Mermaid diagram templates for architecture documentation"
+  }
+}
